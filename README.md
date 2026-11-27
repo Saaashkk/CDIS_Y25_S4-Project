@@ -44,7 +44,7 @@ Many hospitals still use manual appointment booking and paper records, which cau
 - Mobile app
 - FHIR standard support for data exchange
 
-## Team
+## Team - 22
 - [Sashank C] - [2520030405]
 - [Haadi Hasil] - [2520030297]
 - [Raghav A] - [2520030271]
